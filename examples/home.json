@@ -1,0 +1,2127 @@
+{
+ "start": "2027-02-01",
+ "days": 14,
+ "workers": [
+  {
+   "id": "w01",
+   "name": "Aisha",
+   "skills": [
+    "RN",
+    "carer"
+   ],
+   "hourly_rate": 48.0,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-14T00:00",
+     "2027-02-15T00:00"
+    ],
+    [
+     "2027-02-13T00:00",
+     "2027-02-14T00:00"
+    ],
+    [
+     "2027-02-02T00:00",
+     "2027-02-03T00:00"
+    ]
+   ],
+   "dislikes": [
+    "afternoon"
+   ],
+   "areas": [
+    "Banksia",
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w02",
+   "name": "Ben",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 32.5,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-08T00:00",
+     "2027-02-09T00:00"
+    ],
+    [
+     "2027-02-11T00:00",
+     "2027-02-12T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w03",
+   "name": "Carla",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 32.5,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-14T00:00",
+     "2027-02-15T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w04",
+   "name": "Dev",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 31.0,
+   "casual": true,
+   "contract_hours": 0,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-08T00:00",
+     "2027-02-09T00:00"
+    ],
+    [
+     "2027-02-05T00:00",
+     "2027-02-06T00:00"
+    ],
+    [
+     "2027-02-12T00:00",
+     "2027-02-13T00:00"
+    ]
+   ],
+   "dislikes": [
+    "afternoon",
+    "night"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w05",
+   "name": "Elena",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-11T00:00",
+     "2027-02-12T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w06",
+   "name": "Farid",
+   "skills": [
+    "RN",
+    "carer"
+   ],
+   "hourly_rate": 48.0,
+   "casual": false,
+   "contract_hours": 60,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-07T00:00",
+     "2027-02-08T00:00"
+    ]
+   ],
+   "dislikes": [
+    "afternoon",
+    "weekend"
+   ],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w07",
+   "name": "Grace",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-04T00:00",
+     "2027-02-05T00:00"
+    ],
+    [
+     "2027-02-06T00:00",
+     "2027-02-07T00:00"
+    ],
+    [
+     "2027-02-14T00:00",
+     "2027-02-15T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Banksia",
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w08",
+   "name": "Hugo",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 32.5,
+   "casual": true,
+   "contract_hours": 0,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-05T00:00",
+     "2027-02-06T00:00"
+    ],
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend",
+    "afternoon"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w09",
+   "name": "Imani",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 60,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-14T00:00",
+     "2027-02-15T00:00"
+    ],
+    [
+     "2027-02-05T00:00",
+     "2027-02-06T00:00"
+    ],
+    [
+     "2027-02-02T00:00",
+     "2027-02-03T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend"
+   ],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w10",
+   "name": "Jonah",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 60,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-04T00:00",
+     "2027-02-05T00:00"
+    ],
+    [
+     "2027-02-05T00:00",
+     "2027-02-06T00:00"
+    ],
+    [
+     "2027-02-13T00:00",
+     "2027-02-14T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend"
+   ],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w11",
+   "name": "Kavya",
+   "skills": [
+    "RN",
+    "carer"
+   ],
+   "hourly_rate": 48.0,
+   "casual": false,
+   "contract_hours": 60,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-08T00:00",
+     "2027-02-09T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w12",
+   "name": "Liam",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 32.5,
+   "casual": true,
+   "contract_hours": 0,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-11T00:00",
+     "2027-02-12T00:00"
+    ],
+    [
+     "2027-02-03T00:00",
+     "2027-02-04T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend",
+    "night"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w13",
+   "name": "Mei",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-09T00:00",
+     "2027-02-10T00:00"
+    ],
+    [
+     "2027-02-02T00:00",
+     "2027-02-03T00:00"
+    ],
+    [
+     "2027-02-03T00:00",
+     "2027-02-04T00:00"
+    ]
+   ],
+   "dislikes": [
+    "night"
+   ],
+   "areas": [
+    "Banksia",
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w14",
+   "name": "Noah",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 32.5,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ],
+    [
+     "2027-02-08T00:00",
+     "2027-02-09T00:00"
+    ],
+    [
+     "2027-02-14T00:00",
+     "2027-02-15T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend",
+    "night"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w15",
+   "name": "Olive",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-04T00:00",
+     "2027-02-05T00:00"
+    ],
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ],
+    [
+     "2027-02-14T00:00",
+     "2027-02-15T00:00"
+    ]
+   ],
+   "dislikes": [
+    "afternoon",
+    "night"
+   ],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w16",
+   "name": "Pavel",
+   "skills": [
+    "RN",
+    "carer"
+   ],
+   "hourly_rate": 48.0,
+   "casual": true,
+   "contract_hours": 0,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-06T00:00",
+     "2027-02-07T00:00"
+    ],
+    [
+     "2027-02-08T00:00",
+     "2027-02-09T00:00"
+    ],
+    [
+     "2027-02-05T00:00",
+     "2027-02-06T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend",
+    "afternoon"
+   ],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w17",
+   "name": "Quinn",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 60,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-13T00:00",
+     "2027-02-14T00:00"
+    ],
+    [
+     "2027-02-03T00:00",
+     "2027-02-04T00:00"
+    ],
+    [
+     "2027-02-09T00:00",
+     "2027-02-10T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w18",
+   "name": "Rosa",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-14T00:00",
+     "2027-02-15T00:00"
+    ],
+    [
+     "2027-02-06T00:00",
+     "2027-02-07T00:00"
+    ]
+   ],
+   "dislikes": [
+    "afternoon",
+    "night"
+   ],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w19",
+   "name": "Sam",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-06T00:00",
+     "2027-02-07T00:00"
+    ],
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend",
+    "night"
+   ],
+   "areas": [
+    "Banksia",
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w20",
+   "name": "Tara",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 31.0,
+   "casual": true,
+   "contract_hours": 0,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-10T00:00",
+     "2027-02-11T00:00"
+    ],
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ]
+   ],
+   "dislikes": [
+    "afternoon",
+    "weekend"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w21",
+   "name": "Umar",
+   "skills": [
+    "RN",
+    "carer"
+   ],
+   "hourly_rate": 48.0,
+   "casual": false,
+   "contract_hours": 60,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ],
+    [
+     "2027-02-11T00:00",
+     "2027-02-12T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w22",
+   "name": "Vera",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 32.5,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ],
+    [
+     "2027-02-13T00:00",
+     "2027-02-14T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w23",
+   "name": "Will",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 31.0,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-03T00:00",
+     "2027-02-04T00:00"
+    ],
+    [
+     "2027-02-06T00:00",
+     "2027-02-07T00:00"
+    ],
+    [
+     "2027-02-05T00:00",
+     "2027-02-06T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w24",
+   "name": "Xin",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": true,
+   "contract_hours": 0,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-09T00:00",
+     "2027-02-10T00:00"
+    ],
+    [
+     "2027-02-03T00:00",
+     "2027-02-04T00:00"
+    ]
+   ],
+   "dislikes": [
+    "weekend"
+   ],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w25",
+   "name": "Yara",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 31.0,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-06T00:00",
+     "2027-02-07T00:00"
+    ],
+    [
+     "2027-02-08T00:00",
+     "2027-02-09T00:00"
+    ],
+    [
+     "2027-02-13T00:00",
+     "2027-02-14T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Banksia",
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w26",
+   "name": "Zane",
+   "skills": [
+    "RN",
+    "carer"
+   ],
+   "hourly_rate": 48.0,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-06T00:00",
+     "2027-02-07T00:00"
+    ],
+    [
+     "2027-02-07T00:00",
+     "2027-02-08T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w27",
+   "name": "Anya",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 31.0,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-12T00:00",
+     "2027-02-13T00:00"
+    ],
+    [
+     "2027-02-09T00:00",
+     "2027-02-10T00:00"
+    ]
+   ],
+   "dislikes": [
+    "night",
+    "afternoon"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w28",
+   "name": "Bram",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 31.0,
+   "casual": true,
+   "contract_hours": 0,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-07T00:00",
+     "2027-02-08T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Banksia"
+   ]
+  },
+  {
+   "id": "w29",
+   "name": "Chloe",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 45,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-09T00:00",
+     "2027-02-10T00:00"
+    ],
+    [
+     "2027-02-11T00:00",
+     "2027-02-12T00:00"
+    ],
+    [
+     "2027-02-07T00:00",
+     "2027-02-08T00:00"
+    ]
+   ],
+   "dislikes": [],
+   "areas": [
+    "Wattle"
+   ]
+  },
+  {
+   "id": "w30",
+   "name": "Dina",
+   "skills": [
+    "carer"
+   ],
+   "hourly_rate": 34.0,
+   "casual": false,
+   "contract_hours": 38,
+   "max_hours": 76,
+   "unavailable": [
+    [
+     "2027-02-11T00:00",
+     "2027-02-12T00:00"
+    ],
+    [
+     "2027-02-01T00:00",
+     "2027-02-02T00:00"
+    ],
+    [
+     "2027-02-07T00:00",
+     "2027-02-08T00:00"
+    ]
+   ],
+   "dislikes": [
+    "night",
+    "weekend"
+   ],
+   "areas": [
+    "Banksia"
+   ]
+  }
+ ],
+ "shifts": [
+  {
+   "id": "d01-morning-1",
+   "start": "2027-02-01T07:00",
+   "end": "2027-02-01T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d01-morning-2",
+   "start": "2027-02-01T07:00",
+   "end": "2027-02-01T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d01-morning-3",
+   "start": "2027-02-01T07:00",
+   "end": "2027-02-01T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d01-morning-4",
+   "start": "2027-02-01T07:00",
+   "end": "2027-02-01T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d01-morning-5",
+   "start": "2027-02-01T07:00",
+   "end": "2027-02-01T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d01-afternoon-1",
+   "start": "2027-02-01T15:00",
+   "end": "2027-02-01T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d01-afternoon-2",
+   "start": "2027-02-01T15:00",
+   "end": "2027-02-01T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d01-afternoon-3",
+   "start": "2027-02-01T15:00",
+   "end": "2027-02-01T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d01-afternoon-4",
+   "start": "2027-02-01T15:00",
+   "end": "2027-02-01T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d01-afternoon-5",
+   "start": "2027-02-01T15:00",
+   "end": "2027-02-01T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d01-night-1",
+   "start": "2027-02-01T23:00",
+   "end": "2027-02-02T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d01-night-2",
+   "start": "2027-02-01T23:00",
+   "end": "2027-02-02T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d01-night-3",
+   "start": "2027-02-01T23:00",
+   "end": "2027-02-02T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d02-morning-1",
+   "start": "2027-02-02T07:00",
+   "end": "2027-02-02T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d02-morning-2",
+   "start": "2027-02-02T07:00",
+   "end": "2027-02-02T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d02-morning-3",
+   "start": "2027-02-02T07:00",
+   "end": "2027-02-02T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d02-morning-4",
+   "start": "2027-02-02T07:00",
+   "end": "2027-02-02T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d02-morning-5",
+   "start": "2027-02-02T07:00",
+   "end": "2027-02-02T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d02-afternoon-1",
+   "start": "2027-02-02T15:00",
+   "end": "2027-02-02T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d02-afternoon-2",
+   "start": "2027-02-02T15:00",
+   "end": "2027-02-02T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d02-afternoon-3",
+   "start": "2027-02-02T15:00",
+   "end": "2027-02-02T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d02-afternoon-4",
+   "start": "2027-02-02T15:00",
+   "end": "2027-02-02T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d02-afternoon-5",
+   "start": "2027-02-02T15:00",
+   "end": "2027-02-02T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d02-night-1",
+   "start": "2027-02-02T23:00",
+   "end": "2027-02-03T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d02-night-2",
+   "start": "2027-02-02T23:00",
+   "end": "2027-02-03T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d02-night-3",
+   "start": "2027-02-02T23:00",
+   "end": "2027-02-03T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d03-morning-1",
+   "start": "2027-02-03T07:00",
+   "end": "2027-02-03T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d03-morning-2",
+   "start": "2027-02-03T07:00",
+   "end": "2027-02-03T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d03-morning-3",
+   "start": "2027-02-03T07:00",
+   "end": "2027-02-03T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d03-morning-4",
+   "start": "2027-02-03T07:00",
+   "end": "2027-02-03T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d03-morning-5",
+   "start": "2027-02-03T07:00",
+   "end": "2027-02-03T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d03-afternoon-1",
+   "start": "2027-02-03T15:00",
+   "end": "2027-02-03T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d03-afternoon-2",
+   "start": "2027-02-03T15:00",
+   "end": "2027-02-03T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d03-afternoon-3",
+   "start": "2027-02-03T15:00",
+   "end": "2027-02-03T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d03-afternoon-4",
+   "start": "2027-02-03T15:00",
+   "end": "2027-02-03T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d03-afternoon-5",
+   "start": "2027-02-03T15:00",
+   "end": "2027-02-03T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d03-night-1",
+   "start": "2027-02-03T23:00",
+   "end": "2027-02-04T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d03-night-2",
+   "start": "2027-02-03T23:00",
+   "end": "2027-02-04T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d03-night-3",
+   "start": "2027-02-03T23:00",
+   "end": "2027-02-04T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d04-morning-1",
+   "start": "2027-02-04T07:00",
+   "end": "2027-02-04T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d04-morning-2",
+   "start": "2027-02-04T07:00",
+   "end": "2027-02-04T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d04-morning-3",
+   "start": "2027-02-04T07:00",
+   "end": "2027-02-04T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d04-morning-4",
+   "start": "2027-02-04T07:00",
+   "end": "2027-02-04T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d04-morning-5",
+   "start": "2027-02-04T07:00",
+   "end": "2027-02-04T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d04-afternoon-1",
+   "start": "2027-02-04T15:00",
+   "end": "2027-02-04T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d04-afternoon-2",
+   "start": "2027-02-04T15:00",
+   "end": "2027-02-04T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d04-afternoon-3",
+   "start": "2027-02-04T15:00",
+   "end": "2027-02-04T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d04-afternoon-4",
+   "start": "2027-02-04T15:00",
+   "end": "2027-02-04T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d04-afternoon-5",
+   "start": "2027-02-04T15:00",
+   "end": "2027-02-04T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d04-night-1",
+   "start": "2027-02-04T23:00",
+   "end": "2027-02-05T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d04-night-2",
+   "start": "2027-02-04T23:00",
+   "end": "2027-02-05T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d04-night-3",
+   "start": "2027-02-04T23:00",
+   "end": "2027-02-05T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d05-morning-1",
+   "start": "2027-02-05T07:00",
+   "end": "2027-02-05T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d05-morning-2",
+   "start": "2027-02-05T07:00",
+   "end": "2027-02-05T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d05-morning-3",
+   "start": "2027-02-05T07:00",
+   "end": "2027-02-05T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d05-morning-4",
+   "start": "2027-02-05T07:00",
+   "end": "2027-02-05T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d05-morning-5",
+   "start": "2027-02-05T07:00",
+   "end": "2027-02-05T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d05-afternoon-1",
+   "start": "2027-02-05T15:00",
+   "end": "2027-02-05T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d05-afternoon-2",
+   "start": "2027-02-05T15:00",
+   "end": "2027-02-05T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d05-afternoon-3",
+   "start": "2027-02-05T15:00",
+   "end": "2027-02-05T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d05-afternoon-4",
+   "start": "2027-02-05T15:00",
+   "end": "2027-02-05T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d05-afternoon-5",
+   "start": "2027-02-05T15:00",
+   "end": "2027-02-05T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d05-night-1",
+   "start": "2027-02-05T23:00",
+   "end": "2027-02-06T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d05-night-2",
+   "start": "2027-02-05T23:00",
+   "end": "2027-02-06T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d05-night-3",
+   "start": "2027-02-05T23:00",
+   "end": "2027-02-06T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d06-morning-1",
+   "start": "2027-02-06T07:00",
+   "end": "2027-02-06T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d06-morning-2",
+   "start": "2027-02-06T07:00",
+   "end": "2027-02-06T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d06-morning-3",
+   "start": "2027-02-06T07:00",
+   "end": "2027-02-06T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d06-morning-4",
+   "start": "2027-02-06T07:00",
+   "end": "2027-02-06T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d06-morning-5",
+   "start": "2027-02-06T07:00",
+   "end": "2027-02-06T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d06-afternoon-1",
+   "start": "2027-02-06T15:00",
+   "end": "2027-02-06T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d06-afternoon-2",
+   "start": "2027-02-06T15:00",
+   "end": "2027-02-06T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d06-afternoon-3",
+   "start": "2027-02-06T15:00",
+   "end": "2027-02-06T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d06-afternoon-4",
+   "start": "2027-02-06T15:00",
+   "end": "2027-02-06T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d06-afternoon-5",
+   "start": "2027-02-06T15:00",
+   "end": "2027-02-06T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d06-night-1",
+   "start": "2027-02-06T23:00",
+   "end": "2027-02-07T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d06-night-2",
+   "start": "2027-02-06T23:00",
+   "end": "2027-02-07T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d06-night-3",
+   "start": "2027-02-06T23:00",
+   "end": "2027-02-07T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d07-morning-1",
+   "start": "2027-02-07T07:00",
+   "end": "2027-02-07T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d07-morning-2",
+   "start": "2027-02-07T07:00",
+   "end": "2027-02-07T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d07-morning-3",
+   "start": "2027-02-07T07:00",
+   "end": "2027-02-07T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d07-morning-4",
+   "start": "2027-02-07T07:00",
+   "end": "2027-02-07T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d07-morning-5",
+   "start": "2027-02-07T07:00",
+   "end": "2027-02-07T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d07-afternoon-1",
+   "start": "2027-02-07T15:00",
+   "end": "2027-02-07T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d07-afternoon-2",
+   "start": "2027-02-07T15:00",
+   "end": "2027-02-07T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d07-afternoon-3",
+   "start": "2027-02-07T15:00",
+   "end": "2027-02-07T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d07-afternoon-4",
+   "start": "2027-02-07T15:00",
+   "end": "2027-02-07T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d07-afternoon-5",
+   "start": "2027-02-07T15:00",
+   "end": "2027-02-07T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d07-night-1",
+   "start": "2027-02-07T23:00",
+   "end": "2027-02-08T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d07-night-2",
+   "start": "2027-02-07T23:00",
+   "end": "2027-02-08T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d07-night-3",
+   "start": "2027-02-07T23:00",
+   "end": "2027-02-08T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d08-morning-1",
+   "start": "2027-02-08T07:00",
+   "end": "2027-02-08T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d08-morning-2",
+   "start": "2027-02-08T07:00",
+   "end": "2027-02-08T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d08-morning-3",
+   "start": "2027-02-08T07:00",
+   "end": "2027-02-08T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d08-morning-4",
+   "start": "2027-02-08T07:00",
+   "end": "2027-02-08T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d08-morning-5",
+   "start": "2027-02-08T07:00",
+   "end": "2027-02-08T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d08-afternoon-1",
+   "start": "2027-02-08T15:00",
+   "end": "2027-02-08T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d08-afternoon-2",
+   "start": "2027-02-08T15:00",
+   "end": "2027-02-08T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d08-afternoon-3",
+   "start": "2027-02-08T15:00",
+   "end": "2027-02-08T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d08-afternoon-4",
+   "start": "2027-02-08T15:00",
+   "end": "2027-02-08T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d08-afternoon-5",
+   "start": "2027-02-08T15:00",
+   "end": "2027-02-08T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d08-night-1",
+   "start": "2027-02-08T23:00",
+   "end": "2027-02-09T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d08-night-2",
+   "start": "2027-02-08T23:00",
+   "end": "2027-02-09T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d08-night-3",
+   "start": "2027-02-08T23:00",
+   "end": "2027-02-09T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d09-morning-1",
+   "start": "2027-02-09T07:00",
+   "end": "2027-02-09T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d09-morning-2",
+   "start": "2027-02-09T07:00",
+   "end": "2027-02-09T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d09-morning-3",
+   "start": "2027-02-09T07:00",
+   "end": "2027-02-09T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d09-morning-4",
+   "start": "2027-02-09T07:00",
+   "end": "2027-02-09T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d09-morning-5",
+   "start": "2027-02-09T07:00",
+   "end": "2027-02-09T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d09-afternoon-1",
+   "start": "2027-02-09T15:00",
+   "end": "2027-02-09T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d09-afternoon-2",
+   "start": "2027-02-09T15:00",
+   "end": "2027-02-09T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d09-afternoon-3",
+   "start": "2027-02-09T15:00",
+   "end": "2027-02-09T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d09-afternoon-4",
+   "start": "2027-02-09T15:00",
+   "end": "2027-02-09T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d09-afternoon-5",
+   "start": "2027-02-09T15:00",
+   "end": "2027-02-09T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d09-night-1",
+   "start": "2027-02-09T23:00",
+   "end": "2027-02-10T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d09-night-2",
+   "start": "2027-02-09T23:00",
+   "end": "2027-02-10T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d09-night-3",
+   "start": "2027-02-09T23:00",
+   "end": "2027-02-10T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d10-morning-1",
+   "start": "2027-02-10T07:00",
+   "end": "2027-02-10T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d10-morning-2",
+   "start": "2027-02-10T07:00",
+   "end": "2027-02-10T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d10-morning-3",
+   "start": "2027-02-10T07:00",
+   "end": "2027-02-10T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d10-morning-4",
+   "start": "2027-02-10T07:00",
+   "end": "2027-02-10T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d10-morning-5",
+   "start": "2027-02-10T07:00",
+   "end": "2027-02-10T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d10-afternoon-1",
+   "start": "2027-02-10T15:00",
+   "end": "2027-02-10T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d10-afternoon-2",
+   "start": "2027-02-10T15:00",
+   "end": "2027-02-10T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d10-afternoon-3",
+   "start": "2027-02-10T15:00",
+   "end": "2027-02-10T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d10-afternoon-4",
+   "start": "2027-02-10T15:00",
+   "end": "2027-02-10T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d10-afternoon-5",
+   "start": "2027-02-10T15:00",
+   "end": "2027-02-10T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d10-night-1",
+   "start": "2027-02-10T23:00",
+   "end": "2027-02-11T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d10-night-2",
+   "start": "2027-02-10T23:00",
+   "end": "2027-02-11T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d10-night-3",
+   "start": "2027-02-10T23:00",
+   "end": "2027-02-11T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d11-morning-1",
+   "start": "2027-02-11T07:00",
+   "end": "2027-02-11T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d11-morning-2",
+   "start": "2027-02-11T07:00",
+   "end": "2027-02-11T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d11-morning-3",
+   "start": "2027-02-11T07:00",
+   "end": "2027-02-11T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d11-morning-4",
+   "start": "2027-02-11T07:00",
+   "end": "2027-02-11T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d11-morning-5",
+   "start": "2027-02-11T07:00",
+   "end": "2027-02-11T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d11-afternoon-1",
+   "start": "2027-02-11T15:00",
+   "end": "2027-02-11T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d11-afternoon-2",
+   "start": "2027-02-11T15:00",
+   "end": "2027-02-11T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d11-afternoon-3",
+   "start": "2027-02-11T15:00",
+   "end": "2027-02-11T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d11-afternoon-4",
+   "start": "2027-02-11T15:00",
+   "end": "2027-02-11T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d11-afternoon-5",
+   "start": "2027-02-11T15:00",
+   "end": "2027-02-11T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d11-night-1",
+   "start": "2027-02-11T23:00",
+   "end": "2027-02-12T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d11-night-2",
+   "start": "2027-02-11T23:00",
+   "end": "2027-02-12T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d11-night-3",
+   "start": "2027-02-11T23:00",
+   "end": "2027-02-12T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d12-morning-1",
+   "start": "2027-02-12T07:00",
+   "end": "2027-02-12T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d12-morning-2",
+   "start": "2027-02-12T07:00",
+   "end": "2027-02-12T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d12-morning-3",
+   "start": "2027-02-12T07:00",
+   "end": "2027-02-12T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d12-morning-4",
+   "start": "2027-02-12T07:00",
+   "end": "2027-02-12T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d12-morning-5",
+   "start": "2027-02-12T07:00",
+   "end": "2027-02-12T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d12-afternoon-1",
+   "start": "2027-02-12T15:00",
+   "end": "2027-02-12T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d12-afternoon-2",
+   "start": "2027-02-12T15:00",
+   "end": "2027-02-12T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d12-afternoon-3",
+   "start": "2027-02-12T15:00",
+   "end": "2027-02-12T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d12-afternoon-4",
+   "start": "2027-02-12T15:00",
+   "end": "2027-02-12T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d12-afternoon-5",
+   "start": "2027-02-12T15:00",
+   "end": "2027-02-12T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d12-night-1",
+   "start": "2027-02-12T23:00",
+   "end": "2027-02-13T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d12-night-2",
+   "start": "2027-02-12T23:00",
+   "end": "2027-02-13T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d12-night-3",
+   "start": "2027-02-12T23:00",
+   "end": "2027-02-13T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d13-morning-1",
+   "start": "2027-02-13T07:00",
+   "end": "2027-02-13T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d13-morning-2",
+   "start": "2027-02-13T07:00",
+   "end": "2027-02-13T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d13-morning-3",
+   "start": "2027-02-13T07:00",
+   "end": "2027-02-13T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d13-morning-4",
+   "start": "2027-02-13T07:00",
+   "end": "2027-02-13T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d13-morning-5",
+   "start": "2027-02-13T07:00",
+   "end": "2027-02-13T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d13-afternoon-1",
+   "start": "2027-02-13T15:00",
+   "end": "2027-02-13T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d13-afternoon-2",
+   "start": "2027-02-13T15:00",
+   "end": "2027-02-13T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d13-afternoon-3",
+   "start": "2027-02-13T15:00",
+   "end": "2027-02-13T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d13-afternoon-4",
+   "start": "2027-02-13T15:00",
+   "end": "2027-02-13T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d13-afternoon-5",
+   "start": "2027-02-13T15:00",
+   "end": "2027-02-13T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d13-night-1",
+   "start": "2027-02-13T23:00",
+   "end": "2027-02-14T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d13-night-2",
+   "start": "2027-02-13T23:00",
+   "end": "2027-02-14T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d13-night-3",
+   "start": "2027-02-13T23:00",
+   "end": "2027-02-14T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d14-morning-1",
+   "start": "2027-02-14T07:00",
+   "end": "2027-02-14T15:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d14-morning-2",
+   "start": "2027-02-14T07:00",
+   "end": "2027-02-14T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d14-morning-3",
+   "start": "2027-02-14T07:00",
+   "end": "2027-02-14T15:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d14-morning-4",
+   "start": "2027-02-14T07:00",
+   "end": "2027-02-14T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d14-morning-5",
+   "start": "2027-02-14T07:00",
+   "end": "2027-02-14T15:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d14-afternoon-1",
+   "start": "2027-02-14T15:00",
+   "end": "2027-02-14T23:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d14-afternoon-2",
+   "start": "2027-02-14T15:00",
+   "end": "2027-02-14T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d14-afternoon-3",
+   "start": "2027-02-14T15:00",
+   "end": "2027-02-14T23:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d14-afternoon-4",
+   "start": "2027-02-14T15:00",
+   "end": "2027-02-14T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d14-afternoon-5",
+   "start": "2027-02-14T15:00",
+   "end": "2027-02-14T23:00",
+   "skill": "carer",
+   "area": "Wattle"
+  },
+  {
+   "id": "d14-night-1",
+   "start": "2027-02-14T23:00",
+   "end": "2027-02-15T07:00",
+   "skill": "RN",
+   "area": ""
+  },
+  {
+   "id": "d14-night-2",
+   "start": "2027-02-14T23:00",
+   "end": "2027-02-15T07:00",
+   "skill": "carer",
+   "area": "Banksia"
+  },
+  {
+   "id": "d14-night-3",
+   "start": "2027-02-14T23:00",
+   "end": "2027-02-15T07:00",
+   "skill": "carer",
+   "area": "Wattle"
+  }
+ ]
+}
