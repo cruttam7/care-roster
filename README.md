@@ -111,6 +111,5 @@ pytest && ruff check . && mypy
 ## About
 
 A project by [Uttam Dhakal](https://github.com/cruttam7), who works in aged care and has a Bachelor of IT.
-The code was written with Claude, an AI assistant.
 
 [MIT licence](LICENSE)
